@@ -111,6 +111,7 @@ if __name__ == "__main__":
         r"D:\datasets\wmt14_translate_de-en_train.csv"
         r"\wmt14_translate_de-en_train.csv"
     )
+    temp_path = r"D:\datasets\tokenizer_data\temp.txt"
     checkpoint_dir = r"D:\Weights"
     checkpoint_path = os.path.join(
         checkpoint_dir, "transformer_enhanced_checkpoint.pth"
@@ -149,7 +150,7 @@ if __name__ == "__main__":
         print("Loaded existing tokenizer")
     else:
         print("Training new tokenizer...")
-        Tokenizer = tokenizer(data, vocab_size=vocab_size)
+        Tokenizer = tokenizer(data, temp_path,vocab_size=vocab_size)
         print("Tokenizer created")
 
     PAD_ID = Tokenizer.token_to_id("<PAD>")
