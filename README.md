@@ -88,8 +88,8 @@ Key implementation details:
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/<aligaber33>/<Transformer>.git
+cd <Transformer>
 
 python -m venv venv
 source venv/bin/activate        # Windows: venv\Scripts\activate
@@ -181,10 +181,10 @@ Hyperparameters are set at the top of the `__main__` block in each training scri
 ## Limitations
 
 - **No evaluation metric yet.** Validation uses cross-entropy loss only. BLEU on a held-out test set (for example, newstest2014) is not computed.
-- **No inference script in the repository yet.** Decoding is not implemented, so the model cannot translate new sentences from the command line. Greedy or beam search decoding is planned.
+- **There is inference script in the repository, but does not work yet.** Decoding is implemented, but training not finished yet, so the model cannot translate new sentences from the command line. Greedy or beam search decoding is planned.
 - **Subset training.** The model is trained on a small portion of WMT14, so translation quality is limited compared with published systems.
 - **Hardcoded paths.** Data, checkpoint, and temporary file paths are set for a Windows machine and must be edited manually.
-- **Unused components.** A `GradScaler` is created but is not needed for bfloat16 autocast, and `UNK_ID` and `custom_collate` are defined but not used in some paths.
+
 
 ## Roadmap
 
