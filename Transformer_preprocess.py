@@ -10,9 +10,8 @@ data_path = r""
 
 
 
-def tokenizer(data, vocab_size = 32000):
+def tokenizer(data, temp_path ,vocab_size = 32000):
 
-    temp_path = r"D:\datasets\tokenizer_data\temp.txt"
     with open(temp_path, "w", encoding="utf-8") as f:
 
         for _, row in data.iterrows():
